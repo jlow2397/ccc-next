@@ -33,7 +33,7 @@ const board: Person[] = [
     photo: "/profiles/arly.png",
     photoPosition: "object-bottom",
     bio: [
-      "Arly Capuyan is from the Philippines and has worked as a Pharmacy Technician for almost 8 years now. She is a member of Bread of Life Church in Torrance and is actively involved in different ministries through her church including helping at Beacon Light Missions (ministry to the homeless) in Wilmington, CA.",
+      "Arly Capuyan is from the Philippines and has worked as a Pharmacy Technician for almost 8 years now. She is actively involved in different ministries including helping at Beacon Light Missions (ministry to the homeless) in Wilmington, CA.",
       "She has the heart to serve and help where help is needed. She often displays a heartfelt smile when she knows she's being used as an ambassador to show others the love of Jesus.",
     ],
   },
