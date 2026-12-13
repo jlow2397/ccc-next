@@ -45,7 +45,7 @@ export default function AboutPage() {
       <div className="w-full col-span-full text-2xl">
         <div className="md:w-3/4">
           The Compassion Clothing Closet Board of Directors consists of 3
-          members of the Bread of Life Church in Torrance, CA.
+          members.
         </div>
       </div>
 
